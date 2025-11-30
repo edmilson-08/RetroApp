@@ -166,3 +166,4 @@ Sinta-se à vontade para abrir issues e pull requests!
 ---
 
 Desenvolvido com ❤️ usando React Native + Expo + Neo-Brutalism Design
+"# RetroApp"  
